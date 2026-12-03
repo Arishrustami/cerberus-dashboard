@@ -1,56 +1,98 @@
-# Cerberus Defense Grid
+<div align="center">
 
-**Hermes Cyber Defense Division**
+# CERBERUS DEFENSE GRID
+
+### HERMES CYBER DEFENSE DIVISION
 
 *Master the Shadow. Guard the Gate.*
 
-Cerberus is a cybersecurity operations dashboard
-designed to provide centralized visibility into
-security monitoring and network defense.
+![HTML5](https://img.shields.io/badge/HTML5-Frontend-E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-Interface-1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E)
+![Security](https://img.shields.io/badge/Security-Operations-008844)
+![Status](https://img.shields.io/badge/Status-In_Development-orange)
+
+**OFFENSE · DEFENSE · VIGILANCE**
+
+</div>
+
+## Command Center
+
+![Cerberus Defense Grid](docs/cerberus-public-showcase.webp)
+
+*Actual working frontend — sanitized demonstration.*
+
+## Project Overview
+
+Cerberus Defense Grid is a dedicated cybersecurity
+operations interface developed as part of the
+Hermes infrastructure ecosystem.
+
+The project combines security visualization,
+network intelligence, endpoint monitoring,
+and a cinematic command-center interface.
 
 ## Dashboard Modules
 
-- Extended Detection and Response (XDR)
-- Network Intelligence
-- Wireshark and Packet Analysis
-- Network Connectivity and Topology
-- Security Events and Alerts
-- Guardian Endpoint Network
-- Threat Hunting
-- Defense Posture
-- Security Status
+| Module | Purpose |
+|---|---|
+| XDR | Extended detection and response visibility |
+| Wireshark | Packet analysis and traffic visualization |
+| Network Intelligence | Network activity and device visibility |
+| Network Connectivity | Infrastructure topology |
+| Guardian Network | Endpoint security status |
+| Threat Hunting | Security investigation visibility |
+| Security Events | Alert and incident presentation |
+| Defense Posture | Security assessment visualization |
 
-## Technologies
+## Implemented Features
 
-- HTML5
-- CSS3
-- JavaScript
-- SVG visualizations
+- Custom HTML5 and CSS3 dashboard
+- JavaScript-driven interface
 - Responsive command-center layout
-- Browser Fullscreen API
-- Custom cybersecurity artwork
+- Browser full-screen functionality
+- Interactive navigation
+- SVG security icons
+- Animated radar visualization
+- Custom Cerberus artwork
+- Sanitized public demonstration
+
+## Planned Integrations
+
+- Read-only Wazuh XDR telemetry
+- Network intelligence data
+- Packet analysis statistics
+- Endpoint monitoring
+- Security event visualization
+- Dedicated kiosk deployment
 
 ## Architecture
 
-Cerberus separates security visualization from
-the underlying infrastructure and security engines.
+The dashboard is designed to separate security
+visualization from infrastructure configuration
+and underlying security engines.
 
-## Public Demonstration
+## Privacy and Security
 
 This repository contains a sanitized static frontend.
-Endpoint names are illustrative.
 
-No live security telemetry, personal information,
-private configurations or credentials are included.
+Endpoint identifiers are illustrative.
+No private telemetry, personal information,
+credentials, or private configurations are included.
 
-Displayed status indicators do not represent
-verified security assessments.
+The public demonstration does not perform
+live security monitoring.
 
 ## Related Project
 
-[ Cerberus Infrastructure ](
-https://github.com/Arishrustami/cerberus-infrastructure)
+[**Cerberus Infrastructure**](https://github.com/Arishrustami/cerberus-infrastructure)
+
+## Development Status
+
+Active development.
 
 ## Core Principles
 
 **Offense · Defense · Vigilance**
+
+*Master the Shadow. Guard the Gate.*
