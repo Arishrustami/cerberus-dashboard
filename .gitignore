@@ -1,0 +1,14 @@
+.env
+.env.*
+*.key
+*.pem
+*.pcap
+*.pcapng
+*.log
+*.db
+*.sqlite
+*.sqlite3
+secrets/
+data/
+.DS_Store
+node_modules/
