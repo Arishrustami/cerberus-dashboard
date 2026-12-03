@@ -16,6 +16,15 @@
 
 </div>
 
+## Interactive Demonstration
+
+[![Launch Cerberus Defense Grid](https://img.shields.io/badge/LAUNCH-CERBERUS_DEFENSE_GRID-008844?style=for-the-badge)](https://arishrustami.github.io/cerberus-dashboard/)
+
+Explore the interactive command center directly in your browser.
+No installation or authentication is required.
+
+This is a sanitized demonstration without live security telemetry.
+
 ## Command Center
 
 ![Cerberus Defense Grid](docs/cerberus-public-showcase.webp)
