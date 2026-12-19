@@ -10,7 +10,7 @@
 ![CSS3](https://img.shields.io/badge/CSS3-Interface-1572B6)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E)
 ![Security](https://img.shields.io/badge/Security-Operations-008844)
-![Status](https://img.shields.io/badge/Status-In_Development-orange)
+![Status](https://img.shields.io/badge/Status-Operational-008844)
 
 **OFFENSE · DEFENSE · VIGILANCE**
 
@@ -29,7 +29,7 @@ This is a sanitized demonstration without live security telemetry.
 
 ![Cerberus Defense Grid](docs/cerberus-public-showcase.webp)
 
-*Actual working frontend — sanitized demonstration.*
+*AI-edited illustrative dashboard showcase. Displayed metrics and statuses are not verified live telemetry.*
 
 ## Project Overview
 
@@ -66,14 +66,22 @@ and a cinematic command-center interface.
 - Custom Cerberus artwork
 - Sanitized public demonstration
 
-## Planned Integrations
+## Operational Integrations
 
-- Read-only Wazuh XDR telemetry
-- Network intelligence data
-- Packet analysis statistics
-- Endpoint monitoring
+The private Cerberus deployment currently includes:
+
+- Read-only Wazuh security alert summaries
+- Endpoint and agent monitoring
+- Sanitized network telemetry
 - Security event visualization
-- Dedicated kiosk deployment
+- Dedicated Kali Linux dashboard computer
+- Full-screen Firefox kiosk
+- Automated encrypted deployment from Hermes
+- Validated telemetry snapshots
+- Localhost-only dashboard service
+
+The public demonstration uses illustrative data
+and does not connect to the operational system.
 
 ## Architecture
 
@@ -98,7 +106,12 @@ live security monitoring.
 
 ## Development Status
 
-Active development.
+**Operational deployment — active development.**
+
+The core monitoring and deployment pipeline is working.
+Advanced threat visualization, incident investigation,
+historical analytics, and whole-release atomic deployment
+remain future development goals.
 
 ## Core Principles
 
