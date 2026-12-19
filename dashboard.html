@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>Cerberus | Defense Grid</title>
+    <link rel="stylesheet" href="css/theme.css?v=public-v1">
+    <script src="js/dashboard.js?v=public-v1" defer></script>
+</head>
+
+<body>
+
+<header class="command-header">
+
+    <div class="brand">
+        <div class="brand-name">CERBERUS</div>
+        <div class="brand-subtitle">
+            // HERMES CYBER DEFENSE DIVISION
+        </div>
+    </div>
+
+    <div class="command-title">
+        CERBERUS DEFENSE GRID
+        <small>SECURITY OPERATIONS CENTER</small>
+    </div>
+
+    <div class="header-controls">
+        <span id="clock"></span>
+        <button id="fullscreen">FULL SCREEN</button>
+    </div>
+
+</header>
+
+<main class="defense-grid">
+
+    <aside class="navigation panel">
+
+        <div class="shield">&#9930;</div>
+        <h2>SECURITY OPERATIONS</h2>
+
+        <button class="nav-button active"
+                data-module="overview">
+            Command Overview
+        </button>
+
+        <button class="nav-button"
+                data-module="xdr">
+            XDR / Wazuh
+        </button>
+
+        <button class="nav-button"
+                data-module="network">
+            Network Intelligence
+        </button>
+
+        <button class="nav-button"
+                data-module="packets">
+            Wireshark
+        </button>
+
+        <button class="nav-button"
+                data-module="topology">
+            Network Connectivity
+        </button>
+
+        <button class="nav-button"
+                data-module="hunting">
+            Threat Hunting
+        </button>
+
+        <button class="nav-button"
+                data-module="detection">
+            Detection
+        </button>
+
+        <button class="nav-button"
+                data-module="hardening">
+            Hardening
+        </button>
+
+        <button class="nav-button"
+                data-module="response">
+            Active Response
+        </button>
+
+        <button class="nav-button"
+                data-module="protection">
+            Active Protections
+        </button>
+
+        <div class="division-label">
+            HERMES<br>CYBER DEFENSE DIVISION
+        </div>
+
+    </aside>
+
+    <section class="panel-stack">
+
+        <article class="panel">
+            <h2>XDR / THREAT OVERVIEW</h2>
+
+            <div class="metric">
+                <span>Monitored assets</span>
+                <strong>--</strong>
+            </div>
+
+            <div class="metric">
+                <span>Active threats</span>
+                <strong>--</strong>
+            </div>
+
+            <div class="metric">
+                <span>Critical alerts</span>
+                <strong>--</strong>
+            </div>
+
+            <div class="data-placeholder">
+                Awaiting Wazuh integration
+            </div>
+        </article>
+
+        <article class="panel">
+            <h2>WIRESHARK / PACKET ANALYSIS</h2>
+
+            <div class="chart-grid">
+                <span>NO CAPTURE DATA</span>
+            </div>
+
+            <div class="metric">
+                <span>Packets captured</span>
+                <strong>--</strong>
+            </div>
+
+            <div class="metric">
+                <span>Throughput</span>
+                <strong>--</strong>
+            </div>
+
+            <div class="metric">
+                <span>Anomalies</span>
+                <strong>--</strong>
+            </div>
+        </article>
+
+        <article class="panel">
+            <h2>SECURITY EVENTS / ALERTS</h2>
+
+            <div class="severity-grid">
+                <div class="critical">--<small>CRITICAL</small></div>
+                <div class="high">--<small>HIGH</small></div>
+                <div class="medium">--<small>MEDIUM</small></div>
+                <div class="low">--<small>LOW</small></div>
+            </div>
+
+            <div class="data-placeholder">
+                Security event feed pending
+            </div>
+        </article>
+
+        <article class="panel">
+            <h2>THREAT HUNTING</h2>
+
+            <div class="radar">
+                <div class="radar-sweep"></div>
+            </div>
+
+            <div class="metric">
+                <span>Indicators of compromise</span>
+                <strong>--</strong>
+            </div>
+
+            <div class="metric">
+                <span>Investigations</span>
+                <strong>--</strong>
+            </div>
+        </article>
+
+    </section>
+
+    <section class="guardian">
+
+        <div class="guardian-art"></div>
+
+        <div class="guardian-caption">
+            <h1>CERBERUS</h1>
+            <p>HERMES CYBER DEFENSE DIVISION</p>
+            <span>MASTER THE SHADOW.</span>
+            <span>GUARD THE GATE.</span>
+        </div>
+
+        <div class="guardian-status">
+            PUBLIC DEMO / NO LIVE TELEMETRY
+        </div>
+
+    </section>
+
+    <section class="panel-stack">
+
+        <article class="panel">
+            <h2>NETWORK INTELLIGENCE</h2>
+
+            <div class="metric">
+                <span>Discovered devices</span>
+                <strong>--</strong>
+            </div>
+
+            <div class="metric">
+                <span>Active connections</span>
+                <strong>--</strong>
+            </div>
+
+            <div class="metric">
+                <span>External destinations</span>
+                <strong>--</strong>
+            </div>
+
+            <div class="metric">
+                <span>Unknown devices</span>
+                <strong>--</strong>
+            </div>
+
+            <div class="data-placeholder">
+                Network telemetry pending
+            </div>
+        </article>
+
+        <article class="panel">
+            <h2>NETWORK CONNECTIVITY</h2>
+
+            <div class="topology">
+
+                <div class="node">INTERNET</div>
+                <div class="connection"></div>
+                <div class="node">EDGE ROUTER</div>
+                <div class="connection"></div>
+                <div class="node">CORE SWITCH</div>
+                <div class="connection"></div>
+
+                <div class="node-row">
+                    <div class="node">CORE SERVER</div>
+                    <div class="node">DEFENSE NODE</div>
+                </div>
+
+            </div>
+
+            <div class="data-placeholder">
+                Planned topology / status unknown
+            </div>
+        </article>
+
+
+<article class="panel guardian-network">
+    <h2>CERBERUS GUARDIAN NETWORK</h2>
+    <div class="guardian-device-list">
+
+        <div class="guardian-device">
+            <svg class="device-shield"
+                 viewBox="0 0 24 24"
+                 aria-hidden="true">
+                <path d="M12 2 L21 6 V12
+                         C21 17 16 21 12 23
+                         C8 21 3 17 3 12 V6 Z"/>
+                <path d="M9 11 H15 V16 H9 Z"/>
+                <path d="M10 11 V9 A2 2 0 0 1 14 9 V11"/>
+            </svg>
+            <div class="device-identity">
+                <strong>Endpoint Alpha</strong>
+                <small>Windows workstation</small>
+            </div>
+            <div class="device-state">
+                <span class="device-dot"></span>
+                DEMO
+            </div>
+        </div>
+
+        <div class="guardian-device">
+            <svg class="device-shield"
+                 viewBox="0 0 24 24"
+                 aria-hidden="true">
+                <path d="M12 2 L21 6 V12
+                         C21 17 16 21 12 23
+                         C8 21 3 17 3 12 V6 Z"/>
+                <path d="M9 11 H15 V16 H9 Z"/>
+                <path d="M10 11 V9 A2 2 0 0 1 14 9 V11"/>
+            </svg>
+            <div class="device-identity">
+                <strong>Endpoint Beta</strong>
+                <small>Windows workstation</small>
+            </div>
+            <div class="device-state">
+                <span class="device-dot"></span>
+                DEMO
+            </div>
+        </div>
+
+        <div class="guardian-device">
+            <svg class="device-shield"
+                 viewBox="0 0 24 24"
+                 aria-hidden="true">
+                <path d="M12 2 L21 6 V12
+                         C21 17 16 21 12 23
+                         C8 21 3 17 3 12 V6 Z"/>
+                <path d="M9 11 H15 V16 H9 Z"/>
+                <path d="M10 11 V9 A2 2 0 0 1 14 9 V11"/>
+            </svg>
+            <div class="device-identity">
+                <strong>Endpoint Gamma</strong>
+                <small>Client workstation</small>
+            </div>
+            <div class="device-state">
+                <span class="device-dot"></span>
+                DEMO
+            </div>
+        </div>
+
+        <div class="guardian-device">
+            <svg class="device-shield"
+                 viewBox="0 0 24 24"
+                 aria-hidden="true">
+                <path d="M12 2 L21 6 V12
+                         C21 17 16 21 12 23
+                         C8 21 3 17 3 12 V6 Z"/>
+                <path d="M9 11 H15 V16 H9 Z"/>
+                <path d="M10 11 V9 A2 2 0 0 1 14 9 V11"/>
+            </svg>
+            <div class="device-identity">
+                <strong>Operator Workstation</strong>
+                <small>macOS workstation</small>
+            </div>
+            <div class="device-state">
+                <span class="device-dot"></span>
+                DEMO
+            </div>
+        </div>
+
+        <div class="guardian-device">
+            <svg class="device-shield"
+                 viewBox="0 0 24 24"
+                 aria-hidden="true">
+                <path d="M12 2 L21 6 V12
+                         C21 17 16 21 12 23
+                         C8 21 3 17 3 12 V6 Z"/>
+                <path d="M9 11 H15 V16 H9 Z"/>
+                <path d="M10 11 V9 A2 2 0 0 1 14 9 V11"/>
+            </svg>
+            <div class="device-identity">
+                <strong>Primary Server</strong>
+                <small>Linux server</small>
+            </div>
+            <div class="device-state">
+                <span class="device-dot"></span>
+                DEMO
+            </div>
+        </div>
+
+        <div class="guardian-device">
+            <svg class="device-shield"
+                 viewBox="0 0 24 24"
+                 aria-hidden="true">
+                <path d="M12 2 L21 6 V12
+                         C21 17 16 21 12 23
+                         C8 21 3 17 3 12 V6 Z"/>
+                <path d="M9 11 H15 V16 H9 Z"/>
+                <path d="M10 11 V9 A2 2 0 0 1 14 9 V11"/>
+            </svg>
+            <div class="device-identity">
+                <strong>Defense Console</strong>
+                <small>Linux workstation</small>
+            </div>
+            <div class="device-state">
+                <span class="device-dot"></span>
+                DEMO
+            </div>
+        </div>
+
+    </div>
+    <div class="guardian-network-motto">
+        ONE NETWORK. ONE DEFENSE GRID.
+    </div>
+    <div class="data-placeholder">
+        Illustrative endpoint inventory
+    </div>
+</article>
+
+
+        <article class="panel">
+            <h2>DEFENSE POSTURE</h2>
+
+            <div class="metric">
+                <span>Hardening compliance</span>
+                <strong>--</strong>
+            </div>
+
+            <div class="metric">
+                <span>Vulnerabilities</span>
+                <strong>--</strong>
+            </div>
+
+            <div class="metric">
+                <span>Active protections</span>
+                <strong>--</strong>
+            </div>
+
+            <div class="data-placeholder">
+                Assessment pending
+            </div>
+        </article>
+
+    </section>
+
+    <aside class="panel-stack">
+
+        <article class="panel">
+            <h2>LIVE METRICS</h2>
+
+            <div class="metric">
+                <span>Events (24h)</span>
+                <strong>--</strong>
+            </div>
+
+            <div class="metric">
+                <span>Detections (24h)</span>
+                <strong>--</strong>
+            </div>
+
+            <div class="metric">
+                <span>Blocked threats</span>
+                <strong>--</strong>
+            </div>
+        </article>
+
+        <article class="panel alerts">
+            <h2>LIVE ALERT STREAM</h2>
+
+            <div class="data-placeholder">
+                Awaiting security events
+            </div>
+        </article>
+
+        <article class="panel">
+            <h2>SECURITY STATUS</h2>
+
+            <div id="security-status"></div>
+        </article>
+
+        <article class="panel readiness">
+            <div class="status-symbol">&#9672;</div>
+            <strong>DEMO MODE</strong>
+            <small>DEMONSTRATION ENVIRONMENT</small>
+        </article>
+
+    </aside>
+
+</main>
+
+<footer>
+    <span>CERBERUS // v0.1.0</span>
+    <strong>OFFENSE &nbsp; • &nbsp; DEFENSE &nbsp; • &nbsp; VIGILANCE</strong>
+    <span>PUBLIC DEMO</span>
+</footer>
+
+<dialog id="module-dialog">
+    <h2 id="module-title"></h2>
+    <p id="module-description"></p>
+    <button id="close-module">RETURN TO COMMAND GRID</button>
+</dialog>
+
+</body>
+</html>
