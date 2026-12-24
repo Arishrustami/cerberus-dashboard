@@ -12,3 +12,12 @@ secrets/
 data/
 .DS_Store
 node_modules/
+.wrangler/
+.dev.vars*
+**/state/
+**/runtime/
+**/*backups/
+*.tar.gz
+*.sqlite*
+*.zip
+*.pub

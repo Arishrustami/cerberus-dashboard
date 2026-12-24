@@ -1,276 +1,65 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="dark">
-<meta name="description" content="Cerberus Defense Grid — a dedicated cybersecurity operations dashboard within the Hermes Home Node ecosystem.">
-<title>Cerberus Defense Grid | Project</title>
-<style>
-:root {
-  --bg:#030e0b;
-  --panel:#091c16;
-  --green:#7bffaf;
-  --muted:#a4b8ae;
-  --line:#1e5740;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0;
-  background:var(--bg);
-  color:#f0fff6;
-  font:16px/1.65 system-ui,-apple-system,sans-serif;
-}
-a{color:inherit}
-header{
-  border-bottom:1px solid var(--line);
-  background:#04120e;
-}
-nav{
-  max-width:1160px;
-  margin:auto;
-  padding:20px 24px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
-  flex-wrap:wrap;
-}
-.brand{
-  font-weight:900;
-  letter-spacing:.16em;
-  color:var(--green);
-}
-nav .links{
-  display:flex;
-  flex-wrap:wrap;
-  gap:20px;
-}
-nav a{text-decoration:none}
-nav a:hover{color:var(--green)}
-main{max-width:1160px;margin:auto;padding:0 24px}
-.hero{text-align:center;padding:85px 0 50px}
-.eyebrow{
-  color:var(--green);
-  letter-spacing:.25em;
-  font-size:12px;
-  font-weight:700;
-}
-h1{
-  font-size:clamp(40px,7vw,84px);
-  line-height:1.05;
-  letter-spacing:.035em;
-  margin:22px 0;
-  text-shadow:0 0 35px #13a95455;
-}
-h2{font-size:clamp(25px,3vw,38px)}
-h3{color:var(--green)}
-.lead{
-  max-width:740px;
-  margin:0 auto 30px;
-  color:var(--muted);
-  font-size:18px;
-}
-.actions{
-  display:flex;
-  justify-content:center;
-  gap:14px;
-  flex-wrap:wrap;
-}
-.button{
-  display:inline-block;
-  padding:13px 22px;
-  border:1px solid var(--green);
-  text-decoration:none;
-  border-radius:6px;
-  font-weight:700;
-}
-.primary{background:var(--green);color:#04120e}
-.button:hover{filter:brightness(1.15)}
-.showcase{
-  border:1px solid var(--line);
-  background:var(--panel);
-  padding:8px;
-  border-radius:12px;
-}
-.showcase img{
-  display:block;
-  width:100%;
-  height:auto;
-  border-radius:6px;
-}
-.note{color:var(--muted);font-size:13px}
-section{margin:75px 0}
-.grid{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:16px;
-}
-.card{
-  background:var(--panel);
-  border:1px solid var(--line);
-  border-radius:9px;
-  padding:24px;
-}
-.card p{color:var(--muted)}
-pre{
-  background:var(--panel);
-  border:1px solid var(--line);
-  padding:25px;
-  border-radius:9px;
-  overflow-x:auto;
-  color:var(--green);
-  line-height:1.7;
-}
-footer{
-  border-top:1px solid var(--line);
-  padding:30px 24px;
-  text-align:center;
-  color:var(--muted);
-}
-footer a{color:var(--green)}
-@media(max-width:760px){
-  .grid{grid-template-columns:1fr}
-  .hero{padding-top:55px}
-  nav{justify-content:center;text-align:center}
-  pre{font-size:12px}
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Explore Cerberus Defense Grid, Arish Rustami’s rotating security and power dashboard for Hermes Home Node. Try the interactive simulation.">
+  <meta property="og:title" content="Cerberus Defense Grid">
+  <meta property="og:description" content="A security dashboard that keeps watch over network activity and backup power. Try the simulated console.">
+  <meta property="og:image" content="https://arishrustami.github.io/cerberus-dashboard/docs/switch.webp">
+  <title>Cerberus Defense Grid · Hermes Home Node</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="site.css">
+  <script src="gallery.js" defer></script>
 </head>
 <body>
-<header>
-<nav aria-label="Main navigation">
-  <a class="brand" href="./">CERBERUS</a>
-  <div class="links">
-    <a href="#about">About</a>
-    <a href="#architecture">Architecture</a>
-    <a href="#roadmap">Roadmap</a>
-    <a href="dashboard.html">Dashboard Demo</a>
-    <a href="https://github.com/Arishrustami/cerberus-dashboard">GitHub</a>
-  </div>
-</nav>
-</header>
-
+<header><div class="wrap bar">
+  <a class="brand" href="./"><img src="mark.svg" alt="" width="35" height="40"> CERBERUS</a>
+  <nav aria-label="Main"><a href="#gallery">Screenshots</a><a href="#story">Founder</a><a href="#privacy">Privacy</a><a href="https://github.com/Arishrustami/cerberus-dashboard">GitHub ↗</a></nav>
+</div></header>
 <main>
-<section class="hero">
-  <div class="eyebrow">HERMES CYBER DEFENSE DIVISION</div>
-  <h1>CERBERUS<br>DEFENSE GRID</h1>
-  <p class="lead">
-    Master the Shadow. Guard the Gate.
-    A dedicated cybersecurity operations project combining
-    monitoring, network intelligence, and cinematic visualization.
-  </p>
-  <div class="actions">
-    <a class="button primary" href="dashboard.html">Launch Defense Grid</a>
-    <a class="button" href="https://github.com/Arishrustami/cerberus-dashboard">Explore Source &amp; Documentation</a>
-  </div>
-</section>
-
-<div class="showcase">
-  <img src="docs/cerberus-public-showcase.webp"
-       alt="Illustrative Cerberus Defense Grid dashboard with three-headed guardian and security monitoring panels">
-</div>
-<p class="note">
-  AI-edited illustrative showcase. Displayed metrics, devices,
-  and security statuses are not verified live telemetry.
-</p>
-
-<section id="about">
-  <div class="eyebrow">THE PROJECT</div>
-  <h2>Built to Watch the Gate</h2>
-  <p>
-    Cerberus Defense Grid is a cybersecurity visualization
-    and monitoring project within the Hermes Home Node ecosystem.
-    Its operational deployment uses a dedicated Kali Linux
-    workstation and a local full-screen dashboard.
-  </p>
-  <div class="grid">
-    <article class="card">
-      <h3>01 / Vigilance</h3>
-      <p>Read-only Wazuh security event summaries and endpoint monitoring.</p>
-    </article>
-    <article class="card">
-      <h3>02 / Defense</h3>
-      <p>Network telemetry visibility and security posture presentation.</p>
-    </article>
-    <article class="card">
-      <h3>03 / Operations</h3>
-      <p>Automated, validated deployment to a dedicated dashboard computer.</p>
-    </article>
-  </div>
-</section>
-
-<section id="architecture">
-  <div class="eyebrow">SYSTEM DESIGN</div>
-  <h2>Architecture</h2>
-  <p>
-    The public website is independent of the private operational
-    monitoring environment.
-  </p>
-  <pre aria-label="Cerberus architecture diagram">HERMES HOME NODE
-  |
-  +-- Wazuh security alerts
-  +-- Endpoint monitoring
-  +-- Network intelligence
-  |
-  v
-Sanitized telemetry snapshots
-  |
-  v
-Protected SSH synchronization
-  |
-  v
-CERBERUS / KALI LINUX
-  |
-  +-- Validated deployment
-  +-- Localhost dashboard service
-  +-- Firefox kiosk</pre>
-</section>
-
-<section id="roadmap">
-  <div class="eyebrow">ENGINEERING PROGRESS</div>
-  <h2>Development Roadmap</h2>
-  <div class="grid">
-    <article class="card">
-      <h3>Implemented</h3>
-      <p>Custom dashboard, Wazuh summaries, endpoint monitoring, network feeds, and kiosk deployment.</p>
-    </article>
-    <article class="card">
-      <h3>In Development</h3>
-      <p>Enhanced threat visualization, investigation workflows, and data freshness indicators.</p>
-    </article>
-    <article class="card">
-      <h3>Future</h3>
-      <p>Historical analytics, advanced anomaly presentation, and whole-release atomic deployment.</p>
-    </article>
-  </div>
-</section>
-
-<section>
-  <div class="eyebrow">EXPLORE</div>
-  <h2>Enter the Defense Grid</h2>
-  <p>
-    Explore the public interactive demonstration.
-    It uses illustrative content and does not connect
-    to the private monitoring system.
-  </p>
-  <a class="button primary" href="dashboard.html">Launch Dashboard Demo</a>
-</section>
+  <section class="wrap hero" id="about">
+    <div>
+      <div class="eyebrow"><i></i> Hermes Home Node &nbsp; / &nbsp; Security</div>
+      <h1>Cerberus<br><em>Defense Grid</em></h1>
+      <p>See security alerts, network activity and backup power on one rotating display. During an outage, check which devices draw the most power before deciding what to turn off.</p>
+      <div class="actions"><a class="primary" href="demo.html">Launch live demo <span>↗</span></a><a href="#gallery">View screenshots ↓</a></div>
+      <small>Simulated readings and controls · No account required</small>
+    </div>
+    <div class="guardian"><img src="assets/images/cerberus-guardian-v2.webp" alt="The three-headed Cerberus guardian above a green-lit gate" width="380" height="476"></div>
+  </section>
+  <section id="gallery" class="wrap block">
+    <div class="eyebrow">01 &nbsp; / &nbsp; Dashboard screenshots</div>
+    <h2>Inside the console</h2>
+    <div id="choices" aria-label="Select screenshot" role="group"></div>
+    <figure>
+      <a id="full" href="docs/switch.webp"><img id="shot" src="docs/switch.webp" width="1440" height="900" alt="Lab-Switch with 24 fictional ports, measured power and two simulated UPS readings"></a>
+      <figcaption><span id="caption" aria-live="polite">Lab-Switch · Compare measured power with the switch’s reserved budget.</span> <span>Simulated data</span></figcaption>
+    </figure>
+    <noscript><a href="docs/overview.webp">Overview</a> · <a href="docs/traffic.webp">Network traffic</a> · <a href="docs/alerts.webp">Alerts</a> · <a href="docs/ports.webp">Port detail</a></noscript>
+    <p><a href="dashboard.html">Explore the original command center ↗</a></p>
+    <div class="features" id="architecture">
+      <div><b>01 &nbsp; / &nbsp; Watch</b><h3>Hands-free rotation</h3><p>Each section takes the full screen for 12 seconds. Longer tables split into pages, so the last row gets as much attention as the first.</p></div>
+      <div><b>02 &nbsp; / &nbsp; Investigate</b><h3>Follow a signal</h3><p>Compare alert severity, endpoint status and traffic. The private installation checks feed age and groups repeated warnings until recovery.</p></div>
+      <div><b>03 &nbsp; / &nbsp; Conserve</b><h3>Try a power cut</h3><p>Select a powered port in the demo. Switch off simulated Power over Ethernet (PoE), watch the total change, then restore it. No hardware is connected.</p></div>
+    </div>
+    <details id="roadmap"><summary>Architecture &amp; development roadmap</summary><p>The private installation validates incoming snapshots, records alerts and rotates the dashboard. The public edition renders sample data in the browser. A separate simulation models changes in power draw. There is no operational backend on this site.</p><p>Future work includes checking recovery after a power interruption and improving accessibility across small screens. No hardware tests or availability guarantees are implied by the simulation.</p></details>
+  </section>
+  <section class="wrap block story" id="story">
+    <div><div class="eyebrow">02 &nbsp; / &nbsp; Project founder</div><h2>Arish Rustami</h2><a href="https://hermeshomenode.com">Hermes Home Node ↗</a></div>
+    <div><p>Arish Rustami founded and developed Cerberus as part of Hermes Home Node. His design brings two everyday questions together: <strong>What needs attention on the network? What can stay running on battery?</strong></p>
+    <p>That combination shaped the rotating display, the distinction between measured watts and allocated power, and the protected connections that keep an operator from cutting off access to the console.</p></div>
+  </section>
+  <section class="wrap block" id="privacy">
+    <div class="eyebrow">03 &nbsp; / &nbsp; Public edition</div><h2>Privacy &amp; terms</h2>
+    <details open><summary>What does the demo collect?</summary><p>The demo generates fictional data in your browser. It has no sign-in, analytics, tracking cookies or persistent storage. Reloading clears changes. Screenshots use the same fictional data. This site has no connection to the private dashboard or its equipment.</p>
+    <p>When hosted on GitHub Pages, GitHub receives normal web requests and may log IP addresses for security. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>. External links follow the destination’s policies.</p></details>
+    <details><summary>Use, rights &amp; attribution</summary><p>© 2026 Arish Rustami. All rights reserved in eligible original contributions, subject to applicable law, platform terms and existing licenses. AI-assisted development was used. Third-party names and marks, including Wazuh, Cisco, Wireshark and GitHub, belong to their respective owners. No endorsement or affiliation is implied. <a href="https://github.com/Arishrustami/cerberus-dashboard/blob/main/COPYRIGHT.md">Full copyright notice</a>.</p>
+    <p>This demonstration is provided as is, without warranties to the extent permitted by law. It cannot detect real threats, predict battery life or control equipment. Do not rely on it for operational or safety decisions. Nothing here limits rights that cannot legally be excluded.</p></details>
+    <details><summary>Contact &amp; responsible disclosure</summary><p>For permission requests, corrections or privacy concerns, contact the project through <a href="https://hermeshomenode.com">Hermes Home Node</a>. For security issues, <a href="https://github.com/Arishrustami/cerberus-dashboard/security/advisories/new">submit a private report</a>. Never post credentials, private logs or real device details in a public issue.</p></details>
+  </section>
 </main>
-
-<footer>
-  <strong>CERBERUS DEFENSE GRID</strong>
-  <p>Offense · Defense · Vigilance</p>
-  <p>
-    <a href="https://github.com/Arishrustami/cerberus-dashboard">GitHub</a>
-    ·
-    <a href="COPYRIGHT.md">Copyright</a>
-  </p>
-  <small>Hermes Cyber Defense Division · 2026</small>
-<p style="margin:8px 0 0;font-size:14px;color:#7bffaf">
-  Developed by <strong>Arish Rustami</strong>
-</p>
-</footer>
-</body>
-</html>
+<footer><div class="wrap bar"><span>© 2026 Arish Rustami</span><a href="demo.html">Explore the demo ↗</a></div></footer>
+</body></html>

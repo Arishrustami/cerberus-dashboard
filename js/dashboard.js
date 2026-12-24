@@ -66,7 +66,7 @@ document.querySelectorAll(".nav-button").forEach(button => {
             module[0];
 
         document.getElementById("module-description").textContent =
-            module[1] + " Live integration is pending.";
+            module[1] + " This public preview has no live connection.";
 
         dialog.showModal();
     });

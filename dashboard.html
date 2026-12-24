@@ -2,12 +2,14 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="no-referrer">
     <meta name="viewport"
           content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="dark">
     <title>Cerberus | Defense Grid</title>
-    <link rel="stylesheet" href="css/theme.css?v=public-v1">
-    <script src="js/dashboard.js?v=public-v1" defer></script>
+    <link rel="stylesheet" href="css/theme.css?v=public-v2">
+    <script src="js/dashboard.js?v=public-v2" defer></script>
 </head>
 
 <body>
@@ -15,7 +17,7 @@
 <header class="command-header">
 
     <div class="brand">
-        <div class="brand-name">CERBERUS</div>
+        <a class="brand-name" href="index.html" aria-label="Cerberus project homepage">CERBERUS</a>
         <div class="brand-subtitle">
             // HERMES CYBER DEFENSE DIVISION
         </div>
@@ -191,7 +193,7 @@
         </div>
 
         <div class="guardian-status">
-            PUBLIC DEMO / NO LIVE TELEMETRY
+            <a href="demo.html">OPEN ROTATING DEMO ↗</a> / NO LIVE TELEMETRY
         </div>
 
     </section>

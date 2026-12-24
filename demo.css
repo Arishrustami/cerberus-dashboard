@@ -1,0 +1,41 @@
+body{background:#020e09;color:var(--white);font:16px Arial,sans-serif}
+a{color:var(--green)}
+button,select{background:#062117;border:1px solid var(--border);color:var(--white);font:inherit;border-radius:5px;cursor:pointer}
+button:focus-visible,select:focus-visible{outline:3px solid #ffd37a;outline-offset:2px}
+.brand-name{color:#9fffbe;font-style:italic;font-weight:900;letter-spacing:.08em}
+#tour small{color:#b1dac3}
+#tour .tour-alert{color:#a3ffc5}
+#tour .tour-nav button{border-radius:4px}
+#tour .switch-grid button:focus-visible{outline-offset:0}
+#tour .tour-body{min-width:0}
+#tour select{display:none}
+#port-control{border:1px solid #39ff88;padding:24px}
+#port-control::backdrop{background:#000b}
+#port-control button:hover{border-color:var(--green)}
+#tour .tour-history meter{appearance:none;background:#154732;border:0;transform:rotate(180deg);direction:ltr}
+#tour meter::-webkit-meter-bar{background:#16452d;border:0}
+#tour meter::-webkit-meter-optimum-value{background:#39ff88}
+#tour .tour-history>div>div{min-width:0}
+@media(max-width:1050px),(max-height:650px){
+  #tour[open]{grid-template-columns:1fr}
+  #tour aside{display:none}
+  #tour .tour-main{padding:12px;gap:10px;grid-template-rows:auto auto auto minmax(0,1fr) auto}
+  #tour select{display:block;padding:9px;width:100%}
+  #tour .tour-controls{flex-wrap:wrap;gap:6px;justify-content:flex-start}
+  #tour button{padding:9px;font-size:14px}
+  #tour .tour-cards{grid-template-columns:repeat(2,minmax(0,1fr));height:auto;min-height:100%;gap:8px}
+  #tour .tour-stat{gap:10px;padding:12px}
+  #tour .tour-stat span:nth-child(2){font-size:clamp(21px,5vw,30px)}
+  #tour .switch-grid{grid-template-columns:repeat(auto-fit,minmax(137px,1fr));grid-template-rows:auto;gap:7px}
+  #tour .switch-grid button{padding:10px;font-size:13px;min-height:92px}
+  #tour .switch-grid button span:nth-child(2){font-size:15px}
+  #tour .switch-summary{flex-wrap:wrap;gap:6px;font-size:13px}
+  #tour .tour-history>div>div{font-size:10px}
+  #tour .tour-history>div>div:nth-child(odd){display:none}
+  #tour .tour-history meter{width:13px}
+  #tour td,#tour th{font-size:13px;padding:8px;overflow-wrap:normal}
+  #tour time{display:none}
+  #tour .tour-note{font-size:13px}
+  #tour .tour-head h2{font-size:25px}
+  .tour-controls progress{display:none}
+}

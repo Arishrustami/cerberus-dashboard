@@ -1,120 +1,33 @@
-<div align="center">
+# Cerberus Defense Grid
 
-# CERBERUS DEFENSE GRID
+**Founder and developer: [Arish Rustami](https://github.com/Arishrustami)** · [Hermes Home Node](https://github.com/Arishrustami/hermes-home-node)
 
-### HERMES CYBER DEFENSE DIVISION
+[Project page](https://arishrustami.github.io/cerberus-dashboard/) · **[Launch the interactive demo](https://arishrustami.github.io/cerberus-dashboard/demo.html)** · [Screenshot gallery](https://arishrustami.github.io/cerberus-dashboard/#gallery) · [Original command center](https://arishrustami.github.io/cerberus-dashboard/dashboard.html)
 
-*Master the Shadow. Guard the Gate.*
+Cerberus brings security alerts, network activity and backup power into a rotating dashboard. Rustami’s design pairs hands-free monitoring with an operator’s view of power use: which devices are drawing power, how much the switch has reserved, and which connections need to stay available.
 
-![HTML5](https://img.shields.io/badge/HTML5-Frontend-E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-Interface-1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E)
-![Security](https://img.shields.io/badge/Security-Operations-008844)
-![Status](https://img.shields.io/badge/Status-Operational-008844)
+[![Fictional 24-port switch with measured power, reserved power and two UPS indicators](docs/switch.webp)](https://arishrustami.github.io/cerberus-dashboard/demo.html)
 
-**OFFENSE · DEFENSE · VIGILANCE**
+## Try a simulated outage
 
-</div>
+1. Open the demo and choose **Simulate outage**. The switch view opens and the first UPS changes to battery power.
+2. Select **Display A** and choose **Simulate PoE off**. Check the measured total after closing the dialog.
+3. Select the same port to restore simulated power. **Restore utility** changes the power source. Reloading resets all changes.
 
-## Interactive Demonstration
+The demo advances every 12 seconds on larger displays. Press **P** to pause or resume, or use **←** and **→** to step through pages. Compact screens and reduced-motion preferences start paused.
 
-[![Launch Cerberus Defense Grid](https://img.shields.io/badge/LAUNCH-CERBERUS_DEFENSE_GRID-008844?style=for-the-badge)](https://arishrustami.github.io/cerberus-dashboard/)
+| Overview | Traffic |
+| --- | --- |
+| [![Overview with sample feed and alert counts](docs/overview.webp)](docs/overview.webp) | [![Simulated network samples](docs/traffic.webp)](docs/traffic.webp) |
+| **Port detail** | **Alert queue** |
+| [![Individual port statistics](docs/ports.webp)](docs/ports.webp) | [![Fictional incident queue](docs/alerts.webp)](docs/alerts.webp) |
 
-Explore the interactive command center directly in your browser.
-No installation or authentication is required.
+## Scope and privacy
 
-This is a sanitized demonstration without live security telemetry.
+This repository contains the **public presentation and simulation**. The private installation uses authenticated monitoring, feed freshness checks, alert escalation and recovery. The public site runs on static files with fictional data. There are no credentials, collector connections, live controls or production deployment instructions in the demo. It cannot monitor a network or predict real battery life.
 
-## Command Center
+The site uses no application analytics, advertising, tracking cookies or persistent browser storage. GitHub Pages may log requests for security. See [privacy and terms](https://arishrustami.github.io/cerberus-dashboard/#privacy), [security reporting](SECURITY.md) and [release history](CHANGELOG.md).
 
-![Cerberus Defense Grid](docs/cerberus-public-showcase.webp)
+## Rights
 
-*AI-edited illustrative dashboard showcase. Displayed metrics and statuses are not verified live telemetry.*
-
-## Project Overview
-
-Cerberus Defense Grid is a dedicated cybersecurity
-operations interface developed as part of the
-Hermes infrastructure ecosystem.
-
-The project combines security visualization,
-network intelligence, endpoint monitoring,
-and a cinematic command-center interface.
-
-## Dashboard Modules
-
-| Module | Purpose |
-|---|---|
-| XDR | Extended detection and response visibility |
-| Wireshark | Packet analysis and traffic visualization |
-| Network Intelligence | Network activity and device visibility |
-| Network Connectivity | Infrastructure topology |
-| Guardian Network | Endpoint security status |
-| Threat Hunting | Security investigation visibility |
-| Security Events | Alert and incident presentation |
-| Defense Posture | Security assessment visualization |
-
-## Implemented Features
-
-- Custom HTML5 and CSS3 dashboard
-- JavaScript-driven interface
-- Responsive command-center layout
-- Browser full-screen functionality
-- Interactive navigation
-- SVG security icons
-- Animated radar visualization
-- Custom Cerberus artwork
-- Sanitized public demonstration
-
-## Operational Integrations
-
-The private Cerberus deployment currently includes:
-
-- Read-only Wazuh security alert summaries
-- Endpoint and agent monitoring
-- Sanitized network telemetry
-- Security event visualization
-- Dedicated Kali Linux dashboard computer
-- Full-screen Firefox kiosk
-- Automated encrypted deployment from Hermes
-- Validated telemetry snapshots
-- Localhost-only dashboard service
-
-The public demonstration uses illustrative data
-and does not connect to the operational system.
-
-## Architecture
-
-The dashboard is designed to separate security
-visualization from infrastructure configuration
-and underlying security engines.
-
-## Privacy and Security
-
-This repository contains a sanitized static frontend.
-
-Endpoint identifiers are illustrative.
-No private telemetry, personal information,
-credentials, or private configurations are included.
-
-The public demonstration does not perform
-live security monitoring.
-
-## Related Project
-
-[**Cerberus Infrastructure**](https://github.com/Arishrustami/cerberus-infrastructure)
-
-## Development Status
-
-**Operational deployment — active development.**
-
-The core monitoring and deployment pipeline is working.
-Advanced threat visualization, incident investigation,
-historical analytics, and whole-release atomic deployment
-remain future development goals.
-
-## Core Principles
-
-**Offense · Defense · Vigilance**
-
-*Master the Shadow. Guard the Gate.*
+© 2026 Arish Rustami. All rights reserved in eligible original contributions. AI-assisted development was used. Public visibility does not grant an open-source license. Existing licenses, applicable law and GitHub’s platform terms remain in effect. Third-party names and marks belong to their owners; no endorsement is implied. See [COPYRIGHT.md](COPYRIGHT.md).
